@@ -1,0 +1,28 @@
+# meevax
+
+[![Build Status](https://travis-ci.org/yamacir-kit/meevax.svg?branch=master)](https://travis-ci.org/yamacir-kit/meevax)
+
+Version X.X.X in development.
+
+## Installation
+
+### Dependency
+
+- C++17
+- Boost C++ Libraries 1.58.0 or later
+
+### Ubuntu (16.04 or later)
+
+``` bash
+sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
+sudo apt update
+sudo apt install g++-7 libboost-all-dev
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-7 90 # might be harmful for your environment
+
+git clone -b master http://github.com/yamacir-kit/meevax.git
+mkdir -p meevax/build
+cd meevax/build
+cmake ..
+make
+```
+
