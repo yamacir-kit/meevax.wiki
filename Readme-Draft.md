@@ -2,14 +2,17 @@
 
 [![Build Status](https://travis-ci.org/yamacir-kit/meevax.svg?branch=master)](https://travis-ci.org/yamacir-kit/meevax)
 
-Version X.X.X in development.
+Version X.Y.Z in development.
 
 ## Installation
 
+Installation has been tested on Ubuntu 16.04 only.
+
 ### Dependency
 
-- C++17
-- Boost C++ Libraries 1.58.0 or later
+- **C++17**
+- **Boost C++ Libraries 1.58.0** (Ubuntu 16.04 default) or later
+- **CMake 3.5.1** (Ubuntu 16.04 default) or later
 
 ### Ubuntu (16.04 or later)
 
