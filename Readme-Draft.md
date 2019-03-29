@@ -1,8 +1,16 @@
-# meevax
+<h1 align="center">
+  meevax
+</h1>
 
-[![Build Status](https://travis-ci.org/yamacir-kit/meevax.svg?branch=master)](https://travis-ci.org/yamacir-kit/meevax)
+<h3 align="center">
+  The Monadic Expression EVAluator and eXtensions.
+</h3>
 
-Version X.Y.Z in development.
+<div align="center">
+  <a href="https://travis-ci.org/yamacir-kit/meevax">
+    <img src="https://travis-ci.org/yamacir-kit/meevax.svg?branch=master" alt="Build Status"/>
+  </a>
+</div>
 
 ## Installation
 
