@@ -37,3 +37,8 @@ cmake ..
 make
 ```
 
+## Specification
+
+### Virtual Machine
+
+Simple SECD machine
