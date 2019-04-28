@@ -15,8 +15,14 @@
 ## Introduction
 
 Meevax Lisp is a lisp-1 programming language written in C++17.
-
 This language aiming highly ABI level compatibility for modern C++ program.
+
+Philip Greenspun sayd "Any sufficiently complicated C or Fortran program contains an ad hoc informally-specified bug-ridden slow implementation of half of Common Lisp" in "Tenth Rule of Programming".
+
+I partially agree with the comment.
+Modern C++ greedly takes in other functional programming language features.
+But, C++ lacks extream runtime dynamics yet.
+So, I decided to give fully implementation of Lisp to modern C++.
 
 ### Simple Specification
 
