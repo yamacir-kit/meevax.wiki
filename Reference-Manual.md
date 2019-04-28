@@ -12,6 +12,18 @@
   </a>
 </div>
 
+## Introduction
+
+Meevax Lisp is a lisp-1 programming language written in C++17.
+
+This language aiming highly ABI level compatibility for modern C++ program.
+
+### Simple Specification
+
+- Dynamic typing (based on C++ RTTI)
+- Reference counting GC (based on C++ shared pointer)
+- SECD virtual machine based execution
+
 ## Installation
 
 Installation has been tested on Ubuntu 16.04 only.
