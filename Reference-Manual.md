@@ -1,5 +1,5 @@
 <h1 align="center">
-  meevax
+  Meevax Lisp System 0
 </h1>
 
 <h3 align="center">
