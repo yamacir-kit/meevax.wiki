@@ -12,6 +12,11 @@
   </a>
 </div>
 
+## Contents
+
+- [Introduction](#Introduction)
+- [Installation](#Installation)
+
 ## Introduction
 
 Meevax Lisp is a lisp-1 programming language written in C++17.
