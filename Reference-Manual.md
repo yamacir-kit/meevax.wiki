@@ -34,9 +34,9 @@ to C++.
 
 ### Simple Specification
 
-- Dynamic typing (based on C++ RTTI)
-- Reference counting GC (based on C++ shared pointer)
-- SECD virtual machine based execution
+- C++ RTTI based dynamic typing
+- C++ standard smart pointer based reference counting GC
+- Simple SECD machine based execution
 
 ## Installation
 
