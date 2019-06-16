@@ -35,7 +35,7 @@ to C++.
 ### Characteristic Features
 
 - C++ RTTI based dynamic typing
-- C++ standard smart pointer based reference counting GC
+- C++ standard smart pointer based **reference counting GC**
 - Simple SECD machine based execution
 
 ## Installation
