@@ -29,8 +29,7 @@ Meevax gives
 - NOT "bug-ridden",
 - ~~NOT "slow"~~
 
-implementation of FULL of Scheme (sorry, meevax is not Common Lisp)
-to C++.
+implementation of FULL of **Scheme** to C++.
 
 ### Characteristic Features
 
