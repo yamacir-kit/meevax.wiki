@@ -63,8 +63,7 @@ cmake ..
 make
 ```
 
-## Specification
+## References
 
-### Virtual Machine
-
-Simple SECD machine
+- TinyScheme ([http://tinyscheme.sourceforge.net/](http://tinyscheme.sourceforge.net/))
+- SECDR-Scheme ([http://www.maroon.dti.ne.jp/nagar17/mulasame/](http://www.maroon.dti.ne.jp/nagar17/mulasame/))
