@@ -25,9 +25,9 @@ This language aiming highly ABI level compatibility for modern C++ program.
 <!-- Philip Greenspun said "Any sufficiently complicated C or FORTRAN program contains an ad hoc informally-specified bug-ridden slow implementation of half of Common Lisp" in "Tenth Rule of Programming". -->
 
 Meevax gives
-- NOT "ad-hoc informally-specified" (based on C++ language features),
-- NOT "bug-ridden" (maybe),
-- NOT "slow" (maybe)
+- NOT "ad-hoc informally-specified",
+- NOT "bug-ridden",
+- ~~NOT "slow"~~
 
 implementation of FULL of Scheme (sorry, meevax is not Common Lisp)
 to C++.
