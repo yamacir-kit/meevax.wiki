@@ -32,7 +32,7 @@ Meevax gives
 implementation of FULL of Scheme (sorry, meevax is not Common Lisp)
 to C++.
 
-### Simple Specification
+### Characteristic Features
 
 - C++ RTTI based dynamic typing
 - C++ standard smart pointer based reference counting GC
