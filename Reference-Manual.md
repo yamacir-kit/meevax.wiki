@@ -3,14 +3,18 @@
 </h1>
 
 <h3 align="center">
-  The Meta Expression EVAluator and eXtensions.
+  The Meta Expression EVAluator and eXtensions
 </h3>
 
 <div align="center">
   <a href="https://travis-ci.org/yamacir-kit/meevax">
     <img src="https://travis-ci.org/yamacir-kit/meevax.svg?branch=master" alt="Build Status"/>
   </a>
+
+  *HEAD Version 0.0.0*
 </div>
+
+<br/>
 
 ## Contents
 
@@ -19,12 +23,12 @@
 - [Dependency](#Dependency)
 - [Installation](#Installation)
 
+<br/>
+
 ## Introduction
 
 Meevax Lisp is a lisp-1 programming language written in C++17.
-This language aiming highly ABI level compatibility for modern C++ program.
-
-<!-- Philip Greenspun said "Any sufficiently complicated C or FORTRAN program contains an ad hoc informally-specified bug-ridden slow implementation of half of Common Lisp" in "Tenth Rule of Programming". -->
+This language aiming highly binary level compatibility for modern C++ program.
 
 Meevax gives
 - NOT "ad-hoc informally-specified",
@@ -39,12 +43,16 @@ implementation of ~~FULL of~~ **Scheme** to C++.
 - C++ standard smart pointer based **reference counting GC**
 - Simple SECD machine based execution
 
+<br/>
+
 ## Usage
 
 | Option | Example&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Effects |
 |:-:|:--|:--|
-| None | `$ meevax` | Start interactive mode with the standard library already imported. |
+| None | `$ meevax` | Start interactive mode ~~with the standard library already imported.~~ |
 | None | `$ meevax < example.scm` | Execute the code in the file as if manually input in interactive mode, and then exit the program in the same way as if you input EOF. |
+
+<br/>
 
 ## Dependency
 
@@ -57,6 +65,8 @@ implementation of ~~FULL of~~ **Scheme** to C++.
 
 - Boost C++ Libraries
 - GNU Multi-Precision Library
+
+<br/>
 
 ## Installation
 
@@ -75,6 +85,8 @@ cd meevax/build
 cmake .. -DCMAKE_CXX_COMPILER=/usr/bin/g++-7
 make
 ```
+
+<br/>
 
 ## References
 
