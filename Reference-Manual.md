@@ -15,6 +15,8 @@
 ## Contents
 
 - [Introduction](#Introduction)
+- [Usage](#Usage)
+- [Dependency](#Dependency)
 - [Installation](#Installation)
 
 ## Introduction
@@ -29,7 +31,7 @@ Meevax gives
 - NOT "bug-ridden",
 - ~~NOT "slow"~~
 
-implementation of FULL of **Scheme** to C++.
+implementation of ~~FULL of~~ **Scheme** to C++.
 
 ### Characteristic Features
 
@@ -44,28 +46,33 @@ implementation of FULL of **Scheme** to C++.
 | None | `$ meevax` | Start interactive mode with the standard library already imported. |
 | None | `$ meevax < example.scm` | Execute the code in the file as if manually input in interactive mode, and then exit the program in the same way as if you input EOF. |
 
+## Dependency
+
+### Build Requirements
+
+- C++17
+- CMake
+
+### Library Dependencies
+
+- Boost C++ Libraries
+- GNU Multi-Precision Library
+
 ## Installation
 
 Installation has been tested on Ubuntu 16.04 only.
 
-### Dependency
-
-- **C++17**
-- **Boost C++ Libraries 1.58.0** (Ubuntu 16.04 default) or later
-- **CMake 3.5.1** (Ubuntu 16.04 default) or later
-
-### Ubuntu (16.04 or later)
+### Ubuntu 16.04
 
 ``` bash
-sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
+sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test # for g++-7
 sudo apt update
 sudo apt install g++-7 libboost-all-dev
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-7 90 # might be harmful for your environment
 
 git clone -b master http://github.com/yamacir-kit/meevax.git
 mkdir -p meevax/build
 cd meevax/build
-cmake ..
+cmake .. -DCMAKE_CXX_COMPILER=/usr/bin/g++-7
 make
 ```
 
