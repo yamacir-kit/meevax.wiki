@@ -1,4 +1,5 @@
-| Discriminator | hoge |
+| Discriminator | Result |
 |:-:|:--|
+| `f` | boolean false |
 | `t` | boolean true |
-| `(` | vector literal |
+| `(` | read-time-evaluation |
