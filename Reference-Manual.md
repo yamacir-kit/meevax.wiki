@@ -47,10 +47,10 @@ implementation of ~~FULL of~~ **Scheme** to C++.
 
 ## Usage
 
-| Option | Example&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Effects |
-|:-:|:--|:--|
-| None | `$ meevax` | Start interactive mode ~~with the standard library already imported.~~ |
-| None | `$ meevax < example.scm` | Execute the code in the file as if manually input in interactive mode, and then exit the program in the same way as if you input EOF. |
+| Option | Effects |
+|:-:|:--|
+| None | Start interactive mode ~~with the standard library already imported~~. <br> **Example**: `$ meevax` |
+| None | Execute the code in the file as if manually input in interactive mode, and then exit the program in the same way as if you input EOF. <br/> **Example**: `$ meevax < example.scm` |
 
 <br/>
 
