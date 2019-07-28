@@ -1,21 +1,21 @@
 | Discriminator | Value | Status |
 |:-:|:--|:-:|
 | `a` | | |
-| `b` | | |
+| `b` | binary radix prefix | reserved |
 | `c` | | |
-| `d` | | |
-| `e` | | |
+| `d` | decimal radix prefix | reserved |
+| `e` | exact | reserved |
 | `f` | boolean false | implemented |
 | `g` | | |
 | `h` | | |
 | `h` | | |
-| `i` | | |
+| `i` | inexact | reserved |
 | `j` | | |
 | `k` | | |
 | `l` | | |
 | `m` | | |
 | `n` | | |
-| `o` | | |
+| `o` | octal radix prefix | reserved |
 | `p` | | |
 | `q` | | |
 | `r` | | |
@@ -24,8 +24,9 @@
 | `u` | | |
 | `v` | | |
 | `w` | | |
-| `x` | | |
+| `x` | hexadecimal radix prefix | reserved |
 | `y` | | |
 | `z` | | |
 | `(` | read-time-evaluation | discussing |
 | `\` | character constant | partial implemented |
+| `"` | 
