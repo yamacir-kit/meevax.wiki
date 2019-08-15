@@ -19,21 +19,21 @@ R5RS と本文書で矛盾する記述は本文書のものが優先されます
 1. 残りのすべての言語機能を構築するために必要なプロシージャおよびスペシャルフォーム
 1. ダイナミックリンカ
 
-## Primitive Procedure and Special-Forms
+## Primitive Procedure and Special Forms
 
 純粋な言語コアが提供するプロシージャおよびスペシャルフォームを以下に列挙します。
 この内容は言語仕様がある程度固まるまで、頻繁に増えたり減ったりします。
 
 | バインディング | 効果 |
 |:--|:--|
-| begin | 逐次実行 |
+| begin                          | 逐次実行 |
 | call-with-current-continuation | 与えられたプロシージャを現在の継続を引数として起動する |
-| define | 変数定義 |
-| environment | 環境コンストラクタ |
-| if | 条件分岐 |
-| lambda | クロージャコンストラクタ |
-| quote | オブジェクト外部表現のリテラル化 |
-| set! | 代入 |
+| define                         | 変数定義 |
+| environment                    | 環境コンストラクタ |
+| if                             | 条件分岐 |
+| lambda                         | クロージャコンストラクタ |
+| quote                          | オブジェクト外部表現のリテラル化 |
+| set!                           | 代入 |
 
 # Standard Libraries
 
