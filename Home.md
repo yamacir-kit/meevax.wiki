@@ -47,4 +47,4 @@ R5RS と本文書で矛盾する記述は本文書のものが優先されます
 
 ## Array
 
-## File System
+## Filesystem
