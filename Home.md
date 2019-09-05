@@ -1,9 +1,16 @@
 # Overview
 
-Meevax は Lisp-1 に分類されるプログラミング言語です。
+Meevax is a programming language.
 
 言語機能の大半が R7RS Scheme そのままに実装されており、基本的な使い勝手もそれに準じています。
 しかし、開発者の美的感覚に基づいて導入された少なくない数の非互換要素が存在しており、本文書はその解説を目的としています。
+
+|||
+|---|---|
+| Paradigms | Multi-paradigm: functional, imperative, meta |
+| Stable release | None |
+| Typing | Dynamic, latent, strong |
+| Filename extensions | .meevax |
 
 <br/>
 
