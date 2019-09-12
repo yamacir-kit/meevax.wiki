@@ -1,4 +1,4 @@
-この節では R7RS Scheme と Meevax の差異について述べます。
+In this section, we describe difference between Meevax and R7RS Scheme, and its reason.
 
 ## first-class environment
 おそらく Scheme との最大の相違点として、Meevax は第一級環境（first-class environment）を全面的に採用したという点が挙げられます。
