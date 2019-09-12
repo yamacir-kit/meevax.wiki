@@ -1,1 +1,3 @@
 ## Reference Manual
+
+* [[Reader Discriminators]]
