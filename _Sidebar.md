@@ -1,8 +1,8 @@
 ## Reference Manual
 
 
-* [[Reader Discriminators]]
+- [[Reader Discriminators]]
 
 ### Misc
 
-* [[Version History]]
+- [[Version History]]
