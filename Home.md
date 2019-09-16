@@ -1,5 +1,7 @@
 # Overview
 
+![Meevax Logo](https://github.com/yamacir-kit/meevax/wiki/svg/meevax-logo.v5.svg)
+
 Meevax is a programming language.
 
 言語機能の大半が R7RS Scheme そのままに実装されており、基本的な使い勝手もそれに準じています。
