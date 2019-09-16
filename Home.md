@@ -1,3 +1,5 @@
+![meevax-logo.svg](https://www.dropbox.com/s/tx4armnyght03nd/meevax-logo.v5.svg?dl=0)
+
 # Overview
 
 Meevax is a programming language.
