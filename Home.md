@@ -64,16 +64,16 @@ SECD マシン語へのコンパイル、およびそのマシン語へのユー
 純粋な言語コアが提供する手続きおよびスペシャルフォームを以下に列挙します。
 この内容は言語仕様がある程度固まるまで、頻繁に増えたり減ったりします。
 
-| バインディング | 効果 |
-|:--|:--|
-| begin                          | 逐次実行 |
-| call-with-current-continuation | 与えられたプロシージャを現在の継続を引数として起動する |
-| define                         | 変数定義 |
-| environment                    | 環境コンストラクタ |
-| if                             | 条件分岐 |
-| lambda                         | クロージャコンストラクタ |
-| quote                          | オブジェクト外部表現のリテラル化 |
-| set!                           | 代入 |
+| Binding | Category | Description |
+|:--|:--|:--|
+| begin                          | syntax | 逐次実行 |
+| call-with-current-continuation | syntax | 与えられたプロシージャを現在の継続を引数として起動する |
+| define                         | syntax | 変数定義 |
+| environment                    | syntax | 環境コンストラクタ |
+| if                             | syntax | 条件分岐 |
+| lambda                         | syntax | クロージャコンストラクタ |
+| quote                          | syntax | オブジェクト外部表現のリテラル化 |
+| set!                           | syntax | 代入 |
 
 # Standard Libraries
 
