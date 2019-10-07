@@ -1,4 +1,4 @@
-![Meevax Logo](https://github.com/yamacir-kit/meevax/wiki/svg/meevax-logo.v5.svg)
+![Meevax Logo](https://github.com/yamacir-kit/meevax/wiki/svg/meevax-logo.v6.png)
 
 # Overview
 
