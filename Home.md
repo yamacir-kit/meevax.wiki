@@ -1,18 +1,39 @@
-![Meevax Logo](https://github.com/yamacir-kit/meevax/wiki/svg/meevax-logo.v6.png)
+![Meevax Logo](https://github.com/yamacir-kit/meevax/wiki/svg/meevax-logo.v5.png)
 
 # Overview
 
-Meevax is a programming language.
+Meevax は Lisp-1 に分類されるプログラミング言語処理系です。
+Lisp 方言の一つである Scheme に非常によく似た特徴を持っており、事実、Scheme をベースに設計した言語です。
 
-言語機能の大半が R7RS Scheme そのままに実装されており、基本的な使い勝手もそれに準じています。
-しかし、開発者の美的感覚に基づいて導入された少なくない数の非互換要素が存在しており、本文書はその解説を目的としています。
+そして、Meevax はロボティクスに用いることを目的として開発されています。
+現在、とりわけロボティクスのために存在していたり便利だったりするような機能はありませんが、
+他の Scheme 処理系に対して特筆すべき Meevax の特徴として、C ではなく Modern C++ に組み込まれて利用されることを前提としているという点が挙げられます。
 
+開発者は Scheme に惚れ込んで Meevax を設計しましたが、
+
+
+（もし、C++11/14 で Meevax を利用したいという方が居れば、Issue や Twitter を用いて開発者に知らせてください。
+Meevax の名前が知られる頃には主戦場は C++17 に移行しているだろうと見込んで C++17 で開発を行っていますが、
+）
+
+さて、Meevax は言語のキャッチコピーとして「Programmable programming language」を掲げています。
+
+
+その設計のベースとして最も相応しいプログラミング言語 Scheme でした。
+
+
+Lisp はプログラマが言語設計者であることを想定した言語であると言われることがあります。
+これは、
+
+
+<!--
 |||
 |---|---|
 | Paradigms | Multi-paradigm: functional, imperative, meta |
 | Stable release | None |
 | Typing | Dynamic, latent, strong |
 | Filename extensions | .meevax |
+-->
 
 <br/>
 

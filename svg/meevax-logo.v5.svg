@@ -15,7 +15,10 @@
    id="svg2"
    version="1.1"
    inkscape:version="0.91 r13725"
-   sodipodi:docname="meevax-logo.v5.svg">
+   sodipodi:docname="meevax-logo.v5.svg"
+   inkscape:export-filename="/home/yamasa/Dropbox/works/meevax.wiki/svg/meevax-logo.v5.png"
+   inkscape:export-xdpi="90"
+   inkscape:export-ydpi="90">
   <defs
      id="defs4">
     <marker
@@ -44,7 +47,7 @@
       <path
          inkscape:connector-curvature="0"
          id="path4483"
-         style="fill:#808080;fill-opacity:1;fill-rule:evenodd;stroke:#808080;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
          d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
          transform="scale(-0.6,-0.6)" />
     </marker>
@@ -116,16 +119,16 @@
      borderopacity="1.0"
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1"
-     inkscape:cx="845.04835"
+     inkscape:zoom="0.5"
+     inkscape:cx="801.98905"
      inkscape:cy="99.80103"
      inkscape:document-units="px"
-     inkscape:current-layer="g4264"
+     inkscape:current-layer="g6068"
      showgrid="false"
      inkscape:showpageshadow="false"
-     inkscape:window-width="2495"
-     inkscape:window-height="1416"
-     inkscape:window-x="1985"
+     inkscape:window-width="1855"
+     inkscape:window-height="1056"
+     inkscape:window-x="65"
      inkscape:window-y="24"
      inkscape:window-maximized="1"
      fit-margin-top="0"
@@ -174,7 +177,7 @@
            y="96.867317"
            x="-109.95502"
            id="tspan4627"
-           sodipodi:role="line">Meta Expression EVAluator and eXtensions</tspan></text>
+           sodipodi:role="line">Meta Extensible EVAluator and eXtensions</tspan></text>
       <text
          sodipodi:linespacing="125%"
          id="text4625-2"
@@ -202,32 +205,32 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:446.92736816px;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';fill:#000000;fill-opacity:0.25098039">Λ</tspan></text>
     <g
        id="g6068"
-       style="stroke:#808080;stroke-opacity:1">
+       style="stroke:#000000;stroke-opacity:1">
       <path
          inkscape:connector-curvature="0"
          id="path4174-9"
          d="m 375.20744,-48.674558 74.20402,0"
-         style="fill:none;fill-opacity:0.25098039;fill-rule:evenodd;stroke:#808080;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker4481)" />
+         style="fill:none;fill-opacity:0.25098039;fill-rule:evenodd;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker4481)" />
       <rect
          y="-70.1492"
          x="254.63193"
          height="41.043724"
          width="76.043724"
          id="rect4138-7"
-         style="opacity:1;fill:none;fill-opacity:0.25098039;fill-rule:evenodd;stroke:#808080;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+         style="opacity:1;fill:none;fill-opacity:0.25098039;fill-rule:evenodd;stroke:#000000;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
       <circle
          r="7.6331568"
          cy="-48.949741"
          cx="367.99802"
          id="path4155-6-8"
-         style="opacity:1;fill:#000000;fill-opacity:0.50196078;fill-rule:evenodd;stroke:#808080;stroke-width:3.73368692;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:3.73368692;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
       <rect
          y="-70.1492"
          x="330.65378"
          height="41.043724"
          width="76.043724"
          id="rect4138-7-0"
-         style="opacity:1;fill:none;fill-opacity:0.25098039;fill-rule:evenodd;stroke:#808080;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+         style="opacity:1;fill:none;fill-opacity:0.25098039;fill-rule:evenodd;stroke:#000000;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
     </g>
   </g>
 </svg>
