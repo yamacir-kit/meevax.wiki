@@ -13,3 +13,4 @@
 | vector-from-list | list->vector | |
 | conditional      | cond         | |
 | sequential       | begin        | |
+| equivalent?      | eqv?         | |
