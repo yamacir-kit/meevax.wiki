@@ -9,7 +9,7 @@
 | Meevax | R7RS | 備考 |
 |:--|:--|:--|
 | list-of          | list         | |
-| vector-of        | vector       | `#(...)` は read time evaluation に予約済み | 
+| vector-of        | vector       | `#(...)` は read time evaluation に予約済み |
 | vector-from-list | list->vector | |
 | conditional      | cond         | |
 | sequential       | begin        | |
