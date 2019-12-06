@@ -1,17 +1,26 @@
 ## Reference Manual
 
 - [[Home]]
-- [[Usage]]
 
-### Reader
+### Language
+- [[Expressions]]
 
+#### Reader
 - [[Discriminators]]
 
-### Virtual Machine
-
+#### Virtual Machine
 - [[Instructions]]
 
-### Misc
 
-- [[Naming]]
+### ICE
+
+- [[Usage]]
+
+
+### C++ Library
+
+- [[API]]
+
+### Miscellaneous
+
 - [[History]]
