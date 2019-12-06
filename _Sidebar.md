@@ -1,6 +1,8 @@
 ## Reference Manual
 
-## Reader
+- [[Usage]]
+
+### Reader
 
 - [[Discriminators]]
 
