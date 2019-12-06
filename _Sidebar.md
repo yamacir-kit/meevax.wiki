@@ -1,4 +1,4 @@
-# Reference Manual
+# Revised<sup>0</sup> Report on the Algorithmic Language Meevax
 
 - [[Home]]
 
