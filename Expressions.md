@@ -1,4 +1,6 @@
-# Primitive Expression Types
+# Layer-0
+
+## Primitive Expression Types
 | Form | Description |
 |:-|:-
 | *variable* | Implicit variable reference
@@ -9,14 +11,16 @@
 | (**quote** *datum*) |
 | (**set!** *variable* *expression*) |
 
-# Derived Expression Types
+# Layer-1
+
+## Derived Expression Types
 | Form | Description |
 |:-|:-|
 | (**conditional** *clause1* *clause2* ...) |
 | (**case** *key* *clause1* *clause2*)
 | (**and** *test1* ...)
 
-# Lists
+## Lists
 | Form | Description |
 |:-|:-|
 | (**null?** *object*)
