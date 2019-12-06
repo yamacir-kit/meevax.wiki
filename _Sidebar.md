@@ -7,4 +7,4 @@
 ### Misc
 
 - [[Naming]]
-- [[Version History]]
+- [[History]]
