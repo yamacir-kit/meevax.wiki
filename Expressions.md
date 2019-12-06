@@ -1,7 +1,7 @@
 # Primitive Expression Types
 | Form | Description |
 |:-|:-
-| *variable* |
+| *variable* | Implicit variable reference
 | (*operator* *operand1* ...) |
 | (**lambda** *formals* *body*) |
 | (**if** *test* *consequent* *alternate*) |
