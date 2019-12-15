@@ -5,9 +5,8 @@ Meevax is a programming language classified as Lisp-1.
 
 Meevax has a independent programming language specification aspect, an its
 implementation aspect, a C++ library aspect, and Scheme implementation aspect,
-which call **Meevax language**, **Meevax ICE** (Incremental Compilation
-Environment), **Meevax C++ library**, **Meevax Scheme**. When we simply call
-Meevax, these generic names are intended.
+which call **Meevax language**, **Meevax ICE**, **Meevax C++ library**,
+**Meevax Scheme**. When we simply call Meevax, these generic names are intended.
 
 ## Language
 
