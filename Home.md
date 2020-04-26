@@ -1,4 +1,16 @@
-![Meevax Logo](https://github.com/yamacir-kit/meevax/wiki/svg/meevax-logo.v5.png)
+<!-- ![Meevax Logo](https://github.com/yamacir-kit/meevax/wiki/svg/meevax-logo.v5.png) -->
+
+<h1 align="center">
+  <a href="https://github.com/yamacir-kit/meevax/">
+    <img src="https://github.com/yamacir-kit/meevax/wiki/svg/meevax-logo.v8.png"
+         alt="Meevax Lisp System"/>
+  </a>
+</h1>
+
+<h3 align="center">
+  <img src="https://github.com/yamacir-kit/meevax/wiki/svg/description.png"
+       alt="A programmable programming lanugage."/>
+</h3>
 
 # Introduction
 Meevax is a programming language classified as Lisp-1.
