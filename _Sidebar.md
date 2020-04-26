@@ -21,6 +21,7 @@
 ## C++ Library
 
 - [[API]]
+- [[Typenames]]
 
 ## Scheme Compatibility
 
