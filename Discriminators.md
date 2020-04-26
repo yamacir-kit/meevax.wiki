@@ -1,5 +1,5 @@
 | Character | Represents         | Status              | From        |
-|:---:|:-------------------------|:-------------------:|:------------|
+|:---:|:-------------------------|:--------------------|:------------|
 | `a` |                          |                     |             |
 | `b` | binary radix prefix      | Reserved            | R7RS        |
 | `c` | complex                  | Discussing          | Common Lisp |
@@ -28,6 +28,6 @@
 | `y` |                          |                     |             |
 | `z` |                          |                     |             |
 | `,` | read-time evaluation     | Reserved            | SRFI-10     |
-| `\` | character constant       | Implemented (ASCII) | R7RS        |
+| `\` | character constant       | Partial Implemented | R7RS        |
 | `"` |                          |                     |             |
 
