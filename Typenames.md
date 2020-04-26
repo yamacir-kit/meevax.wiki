@@ -1,37 +1,45 @@
 # Typename Abbreviations
 
-| Type Name              | Template Parameter | Notes |
-|:-----------------------|:-------------------|:-----|
-| A                      | A                  |
-| Boolean                | B                  |
-| Character              | Ch                 |
-| Closure                | C                  |
-| D                      | D                  |
-| Expression             | E                  |
-| Function               | F                  |
-| G                      | G                  |
-| H                      | H                  |
-| Instruction            | I                  |
-| J                      | J                  |
-| K                      | K                  |
-| List                   | L                  |
-| M                      | M                  |
-| N                      | N                  |
-| O                      | O                  |
-| P                      | P                  |
-| Q                      | Q                  |
-| R                      | R                  |
-| Syntactic Continuation | SK                 |
-| String                 | S                  |
-| Stream                 | S                  |
-| Syntax                 | Sy                 |
-| Generic 1              | T                  | **T**ype
-| Generic 1 (Variadic)   | Ts                 | **T**ype**s**
-| Generic 2              | U                  |
-| Generic 2 (Variadic)   | Us                 |
-| Vector                 | V                  |
-| W                      | W                  |
-| X                      | X                  |
-| Y                      | Y                  |
-| Z                      | Z                  |
+| Template Parameter | Type Name              | Notes |
+|:-------------------|:-----------------------|:-----|
+| *s                 | Variadic Postfix       |
+| A                  | Association List       |
+| B                  | Boolean                |
+| C                  | Closure                |
+| C                  | Character              |
+| C                  | Complex Number         |
+| D                  | De Brujin Index        |
+| E                  | Expression             |
+| F                  | Function               |
+| G                  | -                      |
+| H                  | -                      |
+| I                  | Instruction            |
+| I                  | Integer                |
+| Im                 | Imaginary-Part         |
+| J                  | -                      |
+| K                  | Continuation           | **K**ontinuation
+| L                  | List                   |
+| M                  | Machine                |
+| N                  | Number                 |
+| O                  | Object                 |
+| P                  | Pair                   |
+| P                  | Pointer                |
+| P                  | Port                   |
+| P                  | Procedure              |
+| Q                  | -                      |
+| R                  | Reader                 |
+| Re                 | Real-Part              |
+| S                  | Stream                 |
+| S                  | String                 |
+| S                  | Symbol                 |
+| S                  | Syntax                 |
+| SC                 | Syntactic Closure      |
+| SK                 | Syntactic Continuation | **S**yntactic **K**ontinuation
+| T                  | Generic 1              | **T**ype
+| U                  | Generic 2              |
+| V                  | Vector                 |
+| W                  | Writer                 |
+| X                  | -                      |
+| Y                  | -                      |
+| Z                  | -                      |
 
