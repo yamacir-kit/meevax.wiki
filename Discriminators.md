@@ -1,6 +1,6 @@
 | Character | Represents         | Status              | From        |
 |:---:|:-------------------------|:--------------------|:------------|
-| `!` | directive                | Reserved            | Scheme      |
+| `!` | directive                | Reserved            | R7RS        |
 | `"` |                          |                     |             |
 | `,` | read-time evaluation     | Reserved            | SRFI-10     |
 | `\` | character constant       | Partial Implemented | R7RS        |
