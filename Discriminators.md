@@ -1,5 +1,9 @@
 | Character | Represents         | Status              | From        |
 |:---:|:-------------------------|:--------------------|:------------|
+| `!` | directive                | Reserved            | Scheme      |
+| `"` |                          |                     |             |
+| `,` | read-time evaluation     | Reserved            | SRFI-10     |
+| `\` | character constant       | Partial Implemented | R7RS        |
 | `a` |                          |                     |             |
 | `b` | binary radix prefix      | Reserved            | R7RS        |
 | `c` | complex                  | Discussing          | Common Lisp |
@@ -27,7 +31,4 @@
 | `x` | hexadecimal radix prefix | Reserved            | R7RS        |
 | `y` |                          |                     |             |
 | `z` |                          |                     |             |
-| `,` | read-time evaluation     | Reserved            | SRFI-10     |
-| `\` | character constant       | Partial Implemented | R7RS        |
-| `"` |                          |                     |             |
 

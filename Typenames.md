@@ -5,11 +5,13 @@
 | *s                 | Variadic Postfix       |
 | A                  | Association List       |
 | B                  | Boolean                |
-| C                  | Closure                |
 | C                  | Character              |
+| C                  | Closure                |
 | C                  | Complex Number         |
 | D                  | De Brujin Index        |
-| E                  | Expression             |
+| Er                 | Error                  |
+| E                  | Exception              |
+| Ex                 | Expression             |
 | F                  | Function               |
 | G                  | -                      |
 | H                  | -                      |
