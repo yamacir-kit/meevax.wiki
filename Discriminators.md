@@ -3,7 +3,7 @@
 | `!` | Directive                | Reserved            | R7RS        |
 | `"` |                          |                     |             |
 | `,` | Read-Time Evaluation     | Implemented         | SRFI-10     |
-| `/` | File Path                | Discussing          | -           |
+| `/` | Regex                    | Discussing          | Gauche      |
 | `\` | Character Constant       | Partial Implemented | R7RS        |
 | `a` |                          |                     |             |
 | `b` | Binary Radix Prefix      | Reserved            | R7RS        |
@@ -21,7 +21,7 @@
 | `m` |                          |                     |             |
 | `n` |                          |                     |             |
 | `o` | Octal Radix Prefix       | Reserved            | R7RS        |
-| `p` |                          |                     |             |
+| `p` | File Path                | Reserved            | Common Lisp |
 | `q` |                          |                     |             |
 | `r` |                          |                     |             |
 | `s` | Regex Substitute         | Discussing          | -           |
