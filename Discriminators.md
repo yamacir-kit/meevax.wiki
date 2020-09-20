@@ -2,6 +2,7 @@
 |:---:|:-------------------------|:-------------------:|:-----------:|
 | `!` | Directive                | Reserved            | R7RS        |
 | `"` |                          |                     |             |
+| `$` | Execute a shell command  | Discussing          | -           |
 | `,` | Read-Time Evaluation     | Implemented         | SRFI-10     |
 | `/` | Regex                    | Discussing          | Gauche      |
 | `\` | Character Constant       | Partial Implemented | R7RS        |
