@@ -27,7 +27,3 @@
 ## Scheme Compatibility
 
 - [[SRFI-Supporting-Status]]
-
-## Miscellaneous
-
-- [[History]]
